@@ -70,13 +70,5 @@
 "geant4",
 "g4"
 ]
-],
-[
-"testem15+field+msc-geant4-g4",
-[
-"testem15+field+msc",
-"geant4",
-"g4"
-]
 ]
 ]

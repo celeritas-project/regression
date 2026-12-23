@@ -1,0 +1,4456 @@
+{
+ "atlas-tilecal-geant4-g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "atlas-tilecal.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "atlas-tilecal",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.14897587729476564,
+    "avg_time_per_primary": 0.005163458562548077,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.100803963,
+    "total_time": 107.399938101
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "atlas-tilecal-orange-cpu": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "atlas-tilecal.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "atlas-tilecal",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-general-linear": 17.585694602312508,
+     "along-step-neutral": 41.55590329556252,
+     "annihil-2-gamma": 0.15322463237500036,
+     "brems-rel": 0.14455312562499842,
+     "brems-sb": 1.5405050676249996,
+     "conv-bethe-heitler": 0.24463711381250072,
+     "extend-from-primaries": 0.002795050375000115,
+     "extend-from-secondaries": 2.711827878499997,
+     "geo-boundary": 7.2291659363124925,
+     "initialize-tracks": 3.1740768680625027,
+     "ioni-moller-bhabha": 0.21862377818749995,
+     "photoel-livermore": 1.0598907868125012,
+     "physics-discrete-select": 1.1233599686250022,
+     "pre-step": 14.143297507249985,
+     "scat-klein-nishina": 2.9356954147499947,
+     "tracking-cut": 0.135797950125006
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.14022295554222036,
+    "avg_step_per_time": 13188573.890576033,
+    "avg_steps_per_primary": 72349.47230769231,
+    "avg_time_per_primary": 0.005485769189903847,
+    "avg_time_per_step": 7.582320941573185e-08,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     23144,
+     23098,
+     23080,
+     23119,
+     23076,
+     23133,
+     23065,
+     23104,
+     23128,
+     23112,
+     23067,
+     23126,
+     23098,
+     23101,
+     23094,
+     23077
+    ],
+    "num_steps": 1504869024,
+    "pre_emptying_time": null,
+    "queue_hwm": 154305.4375,
+    "setup_time": 0.26346062,
+    "slot_occupancy": null,
+    "total_time": 114.10399915,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "atlas-tilecal-orange-cpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "atlas-tilecal.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "atlas-tilecal",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.1492573480061586,
+    "avg_time_per_primary": 0.005153721270721154,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.254716944,
+    "total_time": 107.197402431
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "atlas-tilecal-orange-gpu": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "atlas-tilecal.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "atlas-tilecal",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 1412
+    },
+    "avg_event_per_time": 1.2441409760382036,
+    "avg_step_per_time": 117001189.34574158,
+    "avg_steps_per_primary": 72339.80442307693,
+    "avg_time_per_primary": 0.0006182826416346154,
+    "avg_time_per_step": 8.546921664573628e-09,
+    "emptying_step": 1413,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 1718,
+    "num_steps": 1504667932,
+    "pre_emptying_time": 0.008935335,
+    "queue_hwm": 14781795.0,
+    "setup_time": 0.780704425,
+    "slot_occupancy": 0.835252131238944,
+    "total_time": 12.860278946,
+    "unconverged": 0,
+    "warmup_time": 0.061830976
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "atlas-tilecal-orange-gpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "atlas-tilecal.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "atlas-tilecal",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 1.0677254985812983,
+    "avg_time_per_primary": 0.0007204386991346154,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.371786212,
+    "total_time": 14.985124942
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "cms-hgcal-geant4-g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "cms-hgcal.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "cms-hgcal",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.052811076684722784,
+    "avg_time_per_primary": 0.014565708891394231,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 1.094424466,
+    "total_time": 302.966744941
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "cms-hgcal-orange-cpu": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "cms-hgcal.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "cms-hgcal",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-general-linear": 28.52492456375002,
+     "along-step-neutral": 46.83817349193748,
+     "annihil-2-gamma": 0.27232091293750316,
+     "brems-rel": 0.24954826043750017,
+     "brems-sb": 3.0767144316249992,
+     "conv-bethe-heitler": 0.4236308431250021,
+     "extend-from-primaries": 0.005378123125003387,
+     "extend-from-secondaries": 3.9809677781874977,
+     "geo-boundary": 26.093996387312536,
+     "initialize-tracks": 3.004134690937498,
+     "ioni-moller-bhabha": 1.4551851231875033,
+     "photoel-livermore": 3.1458947479375,
+     "physics-discrete-select": 2.4740100471874946,
+     "pre-step": 29.815118207999976,
+     "scat-klein-nishina": 1.4959280434375057,
+     "tracking-cut": 0.2550883268124713
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.0879838354319391,
+    "avg_step_per_time": 15178628.421210447,
+    "avg_steps_per_primary": 132704.69466346153,
+    "avg_time_per_primary": 0.008742864702980769,
+    "avg_time_per_step": 6.588210556644308e-08,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     42609,
+     42658,
+     42603,
+     42621,
+     42511,
+     42666,
+     42505,
+     42500,
+     42678,
+     42716,
+     42518,
+     42656,
+     42567,
+     42506,
+     42546,
+     42602
+    ],
+    "num_steps": 2760257649,
+    "pre_emptying_time": null,
+    "queue_hwm": 500982.375,
+    "setup_time": 1.829602322,
+    "slot_occupancy": null,
+    "total_time": 181.851585822,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "cms-hgcal-orange-cpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "cms-hgcal.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "cms-hgcal",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.08808718774197632,
+    "avg_time_per_primary": 0.00873260673826923,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 1.85799939,
+    "total_time": 181.638220156
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "cms-hgcal-orange-gpu": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "cms-hgcal.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "cms-hgcal",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 2645
+    },
+    "avg_event_per_time": 0.8884432212875445,
+    "avg_step_per_time": 153279399.21854186,
+    "avg_steps_per_primary": 132712.17264423077,
+    "avg_time_per_primary": 0.0008658187161538463,
+    "avg_time_per_step": 6.524033921702847e-09,
+    "emptying_step": 2646,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 3122,
+    "num_steps": 2760413191,
+    "pre_emptying_time": 0.006568268,
+    "queue_hwm": 17768272.0,
+    "setup_time": 2.403073232,
+    "slot_occupancy": 0.8432207440505189,
+    "total_time": 18.009029296,
+    "unconverged": 0,
+    "warmup_time": 0.052385938
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "cms-hgcal-orange-gpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "cms-hgcal.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "cms-hgcal",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.7545996416352819,
+    "avg_time_per_primary": 0.0010193892586057693,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 1.983352962,
+    "total_time": 21.203296579
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "cms2018+field+msc-geant4-g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "cms2018.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "cms2018+field+msc",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.08066890437947424,
+    "avg_time_per_primary": 0.00953565410548077,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 9.246895738,
+    "total_time": 198.341605394
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "cms2018-geant4-g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "cms2018.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "cms2018",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.17069878454335768,
+    "avg_time_per_primary": 0.004506363482836538,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 10.26492449,
+    "total_time": 93.732360443
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15+field+msc-geant4-g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem15.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem15+field+msc",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.2404170419726827,
+    "avg_time_per_primary": 0.0031995683954807695,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.03634522,
+    "total_time": 66.551022626
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15+field+msc-orange-cpu": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem15.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "testem15+field+msc",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-neutral": 1.9108620202499986,
+     "along-step-uniform-msc": 25.767265920750006,
+     "annihil-2-gamma": 0.08470446468749984,
+     "brems-rel": 0.06942085218749977,
+     "brems-sb": 1.168988551187499,
+     "conv-bethe-heitler": 0.1692952281249999,
+     "extend-from-primaries": 0.0011531951874999694,
+     "extend-from-secondaries": 1.183982853999998,
+     "geo-boundary": 0.04825366406250052,
+     "initialize-tracks": 0.5562352507499998,
+     "ioni-moller-bhabha": 0.10244893493749975,
+     "photoel-livermore": 1.1331931044999997,
+     "physics-discrete-select": 1.2092204821249979,
+     "pre-step": 6.793771559812505,
+     "scat-klein-nishina": 2.110108229187501,
+     "tracking-cut": 0.05780954212499916
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.31607041507474554,
+    "avg_step_per_time": 12416762.172934722,
+    "avg_steps_per_primary": 30219.07480769231,
+    "avg_time_per_primary": 0.002433732271490385,
+    "avg_time_per_step": 8.053629328422969e-08,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     9662,
+     9668,
+     9657,
+     9646,
+     9644,
+     9634,
+     9640,
+     9640,
+     9656,
+     9670,
+     9654,
+     9649,
+     9639,
+     9659,
+     9658,
+     9642
+    ],
+    "num_steps": 628556756,
+    "pre_emptying_time": null,
+    "queue_hwm": 188607.9375,
+    "setup_time": 0.081829659,
+    "slot_occupancy": null,
+    "total_time": 50.621631247,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15+field+msc-orange-cpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem15.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem15+field+msc",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.3143551035145007,
+    "avg_time_per_primary": 0.0024470121866346155,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.071211223,
+    "total_time": 50.897853482
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15+field+msc-orange-gpu": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem15.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem15+field+msc",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 587
+    },
+    "avg_event_per_time": 7.060632901735761,
+    "avg_step_per_time": 277344135.1320127,
+    "avg_steps_per_primary": 30215.654230769233,
+    "avg_time_per_primary": 0.00010894643298076924,
+    "avg_time_per_step": 3.6056287958784888e-09,
+    "emptying_step": 588,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 694,
+    "num_steps": 628485608,
+    "pre_emptying_time": 0.003625227,
+    "queue_hwm": 29916751.0,
+    "setup_time": 0.275537904,
+    "slot_occupancy": 0.8636463725944761,
+    "total_time": 2.266085806,
+    "unconverged": 0,
+    "warmup_time": 0.061582429
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-limit-step-msc-urban": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-scatter-msc-urban": 0.5,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15+field+msc-orange-gpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem15.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "testem15+field+msc",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 4.27310005353289,
+    "avg_time_per_primary": 0.00018001702735576924,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.188157012,
+    "total_time": 3.744354169
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-limit-step-msc-urban": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-scatter-msc-urban": 0.5,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15+field-geant4-g4": {
+  "input": {
+   "enable_msc": false,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem15.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem15+field",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.28412769943064436,
+    "avg_time_per_primary": 0.0027073417015384617,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.034641515,
+    "total_time": 56.312707392
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15+field-orange-cpu": {
+  "input": {
+   "enable_msc": false,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem15.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "testem15+field",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-neutral": 1.910351792874998,
+     "along-step-uniform-msc": 17.429989061687486,
+     "annihil-2-gamma": 0.08451864762499996,
+     "brems-rel": 0.06943395306249978,
+     "brems-sb": 1.1763553869999999,
+     "conv-bethe-heitler": 0.16928457406249986,
+     "extend-from-primaries": 0.001164007312499965,
+     "extend-from-secondaries": 1.1895046929375008,
+     "geo-boundary": 0.048148926937499885,
+     "initialize-tracks": 0.5630718767499995,
+     "ioni-moller-bhabha": 0.10305460387499984,
+     "photoel-livermore": 1.1297917517499996,
+     "physics-discrete-select": 1.2101653116875,
+     "pre-step": 6.840030508624998,
+     "scat-klein-nishina": 2.1074832092500024,
+     "tracking-cut": 0.057952357687499935
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.38973541640930315,
+    "avg_step_per_time": 15312800.872803228,
+    "avg_steps_per_primary": 30223.267115384617,
+    "avg_time_per_primary": 0.0019737256016346153,
+    "avg_time_per_step": 6.530483928489404e-08,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     9632,
+     9637,
+     9637,
+     9648,
+     9647,
+     9646,
+     9647,
+     9634,
+     9635,
+     9659,
+     9658,
+     9639,
+     9644,
+     9628,
+     9663,
+     9643
+    ],
+    "num_steps": 628643956,
+    "pre_emptying_time": null,
+    "queue_hwm": 188093.1875,
+    "setup_time": 0.082358847,
+    "slot_occupancy": null,
+    "total_time": 41.053492514,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15+field-orange-cpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem15.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem15+field",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.39073149934572965,
+    "avg_time_per_primary": 0.0019686940277884616,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.070983453,
+    "total_time": 40.948835778
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15+field-orange-gpu": {
+  "input": {
+   "enable_msc": false,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem15.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem15+field",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 588
+    },
+    "avg_event_per_time": 7.980299441763389,
+    "avg_step_per_time": 313551563.246942,
+    "avg_steps_per_primary": 30223.616538461538,
+    "avg_time_per_primary": 9.639121625000001e-05,
+    "avg_time_per_step": 3.1892681052029577e-09,
+    "emptying_step": 589,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 703,
+    "num_steps": 628651224,
+    "pre_emptying_time": 0.003172399,
+    "queue_hwm": 30008631.0,
+    "setup_time": 0.269772113,
+    "slot_occupancy": 0.8528144044184244,
+    "total_time": 2.004937298,
+    "unconverged": 0,
+    "warmup_time": 0.061190837
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15+field-orange-gpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem15.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "testem15+field",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 4.589931100389342,
+    "avg_time_per_primary": 0.0001675909185576923,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.187713904,
+    "total_time": 3.485891106
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15+field-orange-gpu+sync": {
+  "input": {
+   "enable_msc": false,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem15.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem15+field",
+   "orange",
+   "gpu+sync"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-neutral": 0.09145036769285818,
+     "along-step-uniform-msc": 0.33814835201948856,
+     "annihil-2-gamma": 0.01986867179349051,
+     "brems-rel": 0.019895296003669398,
+     "brems-sb": 0.10532044875994344,
+     "conv-bethe-heitler": 0.037571584141813136,
+     "extend-from-primaries": 0.0021370880666654445,
+     "extend-from-secondaries": 0.35216588719934205,
+     "geo-boundary": 0.009720832062885178,
+     "initialize-tracks": 0.32675942416861586,
+     "ioni-moller-bhabha": 0.02922905610129222,
+     "photoel-livermore": 0.1216788484472781,
+     "physics-discrete-select": 0.2645555204031993,
+     "pre-step": 0.23602380764484465,
+     "scat-klein-nishina": 0.06182604855578385,
+     "tracking-cut": 0.006572032165713715
+    },
+    "active_hwm": {
+     "count": 1048576,
+     "index": 588
+    },
+    "avg_event_per_time": 7.742406024850802,
+    "avg_step_per_time": 304204564.01421446,
+    "avg_steps_per_primary": 30223.616538461538,
+    "avg_time_per_primary": 9.935293586538463e-05,
+    "avg_time_per_step": 3.2872616597339196e-09,
+    "emptying_step": 589,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 703,
+    "num_steps": 628651224,
+    "pre_emptying_time": 0.003282165,
+    "queue_hwm": 30008631.0,
+    "setup_time": 0.280716992,
+    "slot_occupancy": 0.8528144044184244,
+    "total_time": 2.066541066,
+    "unconverged": 0,
+    "warmup_time": 0.062386639
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15-geant4-g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "testem15.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem15",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.376587333330186,
+    "avg_time_per_primary": 0.0020426358009134615,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.034887712,
+    "total_time": 42.486824659
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15-orange-cpu": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "testem15.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "testem15",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-general-linear": 5.874759417312506,
+     "along-step-neutral": 1.9944937620625047,
+     "annihil-2-gamma": 0.08994071599999982,
+     "brems-rel": 0.07404844381249936,
+     "brems-sb": 1.2077613075000002,
+     "conv-bethe-heitler": 0.17675012075000007,
+     "extend-from-primaries": 0.0011891056249999693,
+     "extend-from-secondaries": 1.2360154589375,
+     "geo-boundary": 0.0524264353124986,
+     "initialize-tracks": 0.5965215314999999,
+     "ioni-moller-bhabha": 0.10800316537499981,
+     "photoel-livermore": 1.1818203558749998,
+     "physics-discrete-select": 1.2611066960625,
+     "pre-step": 7.166344999875001,
+     "scat-klein-nishina": 2.1583712357500002,
+     "tracking-cut": 0.06279646162500015
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.6004881831041537,
+    "avg_step_per_time": 23593329.184865475,
+    "avg_steps_per_primary": 30223.267115384617,
+    "avg_time_per_primary": 0.001281009003798077,
+    "avg_time_per_step": 4.2384861931290085e-08,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     9632,
+     9637,
+     9637,
+     9648,
+     9647,
+     9646,
+     9647,
+     9634,
+     9635,
+     9659,
+     9658,
+     9639,
+     9644,
+     9628,
+     9663,
+     9643
+    ],
+    "num_steps": 628643956,
+    "pre_emptying_time": null,
+    "queue_hwm": 188093.1875,
+    "setup_time": 7.61032502,
+    "slot_occupancy": null,
+    "total_time": 26.644987279,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15-orange-cpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "testem15.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem15",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.5980124245343487,
+    "avg_time_per_primary": 0.0012863123535096152,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.070633848,
+    "total_time": 26.755296953
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15-orange-gpu": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "testem15.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem15",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 588
+    },
+    "avg_event_per_time": 8.311711973081357,
+    "avg_step_per_time": 326572994.0883156,
+    "avg_steps_per_primary": 30223.616538461538,
+    "avg_time_per_primary": 9.254781346153847e-05,
+    "avg_time_per_step": 3.062102556249855e-09,
+    "emptying_step": 589,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 703,
+    "num_steps": 628651224,
+    "pre_emptying_time": 0.003036885,
+    "queue_hwm": 30008631.0,
+    "setup_time": 0.274660517,
+    "slot_occupancy": 0.8528144044184244,
+    "total_time": 1.92499452,
+    "unconverged": 0,
+    "warmup_time": 0.058273974
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem15-orange-gpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "testem15.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "testem15",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 4.778836553872876,
+    "avg_time_per_primary": 0.000160966118125,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.186876864,
+    "total_time": 3.348095257
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-composite+field+msc-geant4-g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-composite.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-composite+field+msc",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.08979764995499408,
+    "avg_time_per_primary": 0.008566268378028846,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.049652918,
+    "total_time": 178.178382263
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-composite+field+msc-orange-cpu": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-composite.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "testem3-composite+field+msc",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-neutral": 11.17221152975,
+     "along-step-uniform-msc": 98.053016271375,
+     "annihil-2-gamma": 0.1842510328125,
+     "brems-rel": 0.16006232224999653,
+     "brems-sb": 1.6318860634374968,
+     "conv-bethe-heitler": 0.3001156205000011,
+     "extend-from-primaries": 0.002812845250000036,
+     "extend-from-secondaries": 1.9154971559374971,
+     "geo-boundary": 4.744957751624994,
+     "initialize-tracks": 0.9809334837499996,
+     "ioni-moller-bhabha": 0.2884520436875016,
+     "photoel-livermore": 1.8457426831874997,
+     "physics-discrete-select": 1.4291141031875012,
+     "pre-step": 19.225930430875,
+     "scat-klein-nishina": 0.9714776083124982,
+     "tracking-cut": 0.1544668314999995
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.09674028043405133,
+    "avg_step_per_time": 9729810.067179233,
+    "avg_steps_per_primary": 77366.62793269231,
+    "avg_time_per_primary": 0.007951504438269232,
+    "avg_time_per_step": 1.0277692915848561e-07,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     24717,
+     24662,
+     24560,
+     24702,
+     24748,
+     24719,
+     24656,
+     24678,
+     24654,
+     24720,
+     24723,
+     24700,
+     24690,
+     24736,
+     24781,
+     24698
+    ],
+    "num_steps": 1609225861,
+    "pre_emptying_time": null,
+    "queue_hwm": 131450.5,
+    "setup_time": 0.115747261,
+    "slot_occupancy": null,
+    "total_time": 165.391292316,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-composite+field+msc-orange-cpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-composite.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-composite+field+msc",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.09197854087558256,
+    "avg_time_per_primary": 0.008363154730528847,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.104924525,
+    "total_time": 173.953618395
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-composite+field+msc-orange-gpu": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-composite.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem3-composite+field+msc",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 1477
+    },
+    "avg_event_per_time": 0.9889970384334097,
+    "avg_step_per_time": 99543342.5596426,
+    "avg_steps_per_primary": 77423.691875,
+    "avg_time_per_primary": 0.0007777887489423078,
+    "avg_time_per_step": 1.0045875236717491e-08,
+    "emptying_step": 1478,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 1786,
+    "num_steps": 1610412791,
+    "pre_emptying_time": 0.011599281,
+    "queue_hwm": 10931826.0,
+    "setup_time": 0.314379482,
+    "slot_occupancy": 0.8599156313487156,
+    "total_time": 16.178005978,
+    "unconverged": 0,
+    "warmup_time": 0.063506481
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-limit-step-msc-urban": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-scatter-msc-urban": 0.5,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-composite+field+msc-orange-gpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-composite.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "testem3-composite+field+msc",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 1.44613826597466,
+    "avg_time_per_primary": 0.0005319206242788461,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.228849932,
+    "total_time": 11.063948985
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-limit-step-msc-urban": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-scatter-msc-urban": 0.5,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-composite+field+msc-orange-gpu+sync": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-composite.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem3-composite+field+msc",
+   "orange",
+   "gpu+sync"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-neutral": 0.9349969931002717,
+     "along-step-uniform-msc": 11.468193801432871,
+     "annihil-2-gamma": 0.04114329660683896,
+     "brems-rel": 0.05178368040174211,
+     "brems-sb": 0.23751475417148024,
+     "conv-bethe-heitler": 0.08548863913211918,
+     "extend-from-primaries": 0.005451776179019483,
+     "extend-from-secondaries": 0.4267222992628845,
+     "geo-boundary": 0.3936317429142093,
+     "initialize-tracks": 0.8780103683155026,
+     "ioni-moller-bhabha": 0.08785100763663609,
+     "photoel-livermore": 0.3071590418610721,
+     "physics-discrete-select": 0.5529763840222733,
+     "pre-step": 0.6286264330446762,
+     "scat-klein-nishina": 0.12384768101107349,
+     "tracking-cut": 0.019522560123354352
+    },
+    "active_hwm": {
+     "count": 1048576,
+     "index": 1477
+    },
+    "avg_event_per_time": 0.9782204825762738,
+    "avg_step_per_time": 98458673.597439,
+    "avg_steps_per_primary": 77423.691875,
+    "avg_time_per_primary": 0.0007863572506730769,
+    "avg_time_per_step": 1.0156545517651692e-08,
+    "emptying_step": 1478,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 1786,
+    "num_steps": 1610412791,
+    "pre_emptying_time": 0.011762398,
+    "queue_hwm": 10931826.0,
+    "setup_time": 0.314945123,
+    "slot_occupancy": 0.8599156313487156,
+    "total_time": 16.356230814,
+    "unconverged": 0,
+    "warmup_time": 0.062903635
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-limit-step-msc-urban": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-scatter-msc-urban": 0.5,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-composite+msc-geant4-g4": {
+  "input": {
+   "enable_msc": true,
+   "field": null,
+   "geometry_name": "testem3-composite.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-composite+msc",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.11236977750175114,
+    "avg_time_per_primary": 0.006845530767548078,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.048946862,
+    "total_time": 142.387039965
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-composite+msc-orange-cpu": {
+  "input": {
+   "enable_msc": true,
+   "field": null,
+   "geometry_name": "testem3-composite.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "testem3-composite+msc",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-general-linear": 62.089339396562515,
+     "along-step-neutral": 11.449196498062507,
+     "annihil-2-gamma": 0.18545261387499973,
+     "brems-rel": 0.15961046443749785,
+     "brems-sb": 1.6513571166874985,
+     "conv-bethe-heitler": 0.3033472290000013,
+     "extend-from-primaries": 0.002865481062500225,
+     "extend-from-secondaries": 1.9958968461249968,
+     "geo-boundary": 4.859030686374986,
+     "initialize-tracks": 1.0408206106250006,
+     "ioni-moller-bhabha": 0.2911381025000002,
+     "photoel-livermore": 1.8687619311875014,
+     "physics-discrete-select": 1.4562161123125017,
+     "pre-step": 18.907809092937512,
+     "scat-klein-nishina": 0.9862841331874995,
+     "tracking-cut": 0.15635210018749757
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.1299067960970703,
+    "avg_step_per_time": 13084371.322074324,
+    "avg_steps_per_primary": 77477.86350961539,
+    "avg_time_per_primary": 0.005921405133076923,
+    "avg_time_per_step": 7.642705754711534e-08,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     24724,
+     24778,
+     24733,
+     24772,
+     24734,
+     24718,
+     24774,
+     24720,
+     24687,
+     24747,
+     24705,
+     24752,
+     24720,
+     24748,
+     24693,
+     24657
+    ],
+    "num_steps": 1611539561,
+    "pre_emptying_time": null,
+    "queue_hwm": 131536.4375,
+    "setup_time": 0.115633266,
+    "slot_occupancy": null,
+    "total_time": 123.165226768,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-composite+msc-orange-cpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": null,
+   "geometry_name": "testem3-composite.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-composite+msc",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.13020904168302389,
+    "avg_time_per_primary": 0.005907660169278846,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.105467816,
+    "total_time": 122.879331521
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-composite+msc-orange-gpu": {
+  "input": {
+   "enable_msc": true,
+   "field": null,
+   "geometry_name": "testem3-composite.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem3-composite+msc",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 1475
+    },
+    "avg_event_per_time": 2.373930021463234,
+    "avg_step_per_time": 239088325.8731937,
+    "avg_steps_per_primary": 77472.41711538461,
+    "avg_time_per_primary": 0.00032403262197115386,
+    "avg_time_per_step": 4.182554695415678e-09,
+    "emptying_step": 1476,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 1727,
+    "num_steps": 1611426276,
+    "pre_emptying_time": 0.004225664,
+    "queue_hwm": 10918574.0,
+    "setup_time": 0.57351008,
+    "slot_occupancy": 0.8898528385659347,
+    "total_time": 6.739878537,
+    "unconverged": 0,
+    "warmup_time": 0.062484679
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-limit-step-msc-urban": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-scatter-msc-urban": 0.5,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-composite+msc-orange-gpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": null,
+   "geometry_name": "testem3-composite.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "testem3-composite+msc",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 1.8118745619713268,
+    "avg_time_per_primary": 0.0004245496820673077,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.224023253,
+    "total_time": 8.830633387
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-limit-step-msc-urban": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-scatter-msc-urban": 0.5,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-expanded+field+msc-geant4-g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-expanded.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-expanded+field+msc",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.09129975142137828,
+    "avg_time_per_primary": 0.008425332569423077,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.053171176,
+    "total_time": 175.246917444
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-expanded+field+msc-orange-cpu": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-expanded.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "testem3-expanded+field+msc",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-neutral": 10.922050986437482,
+     "along-step-uniform-msc": 91.07527551231259,
+     "annihil-2-gamma": 0.16903003449999948,
+     "brems-rel": 0.14583807837499982,
+     "brems-sb": 1.5105005439999997,
+     "conv-bethe-heitler": 0.28627785356250085,
+     "extend-from-primaries": 0.002949231062500149,
+     "extend-from-secondaries": 1.7945658046874984,
+     "geo-boundary": 4.694905432312489,
+     "initialize-tracks": 0.9189912717499984,
+     "ioni-moller-bhabha": 0.23327449362500072,
+     "photoel-livermore": 1.6742587277499987,
+     "physics-discrete-select": 1.2893194738124996,
+     "pre-step": 17.379228113062492,
+     "scat-klein-nishina": 0.9399878710000007,
+     "tracking-cut": 0.1408247431874991
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.09829031235638759,
+    "avg_step_per_time": 9738933.181234641,
+    "avg_steps_per_primary": 76217.95966346154,
+    "avg_time_per_primary": 0.007826109723221154,
+    "avg_time_per_step": 1.0268065109295948e-07,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     24300,
+     24314,
+     24281,
+     24367,
+     24298,
+     24323,
+     24229,
+     24321,
+     24340,
+     24368,
+     24356,
+     24267,
+     24343,
+     24310,
+     24318,
+     24385
+    ],
+    "num_steps": 1585333561,
+    "pre_emptying_time": null,
+    "queue_hwm": 126623.4375,
+    "setup_time": 0.113848954,
+    "slot_occupancy": null,
+    "total_time": 162.783082243,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-expanded+field+msc-orange-cpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-expanded.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-expanded+field+msc",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.09840077537598946,
+    "avg_time_per_primary": 0.007817324266923078,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.103393488,
+    "total_time": 162.600344752
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-expanded+field+msc-orange-gpu": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-expanded.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem3-expanded+field+msc",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 1457
+    },
+    "avg_event_per_time": 1.0011302409398921,
+    "avg_step_per_time": 99183230.13921517,
+    "avg_steps_per_primary": 76208.65826923077,
+    "avg_time_per_primary": 0.0007683623346634615,
+    "avg_time_per_step": 1.00823495927324e-08,
+    "emptying_step": 1458,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 1715,
+    "num_steps": 1585140092,
+    "pre_emptying_time": 0.00716668,
+    "queue_hwm": 10668343.0,
+    "setup_time": 0.309794678,
+    "slot_occupancy": 0.8814620371115104,
+    "total_time": 15.981936561,
+    "unconverged": 0,
+    "warmup_time": 0.0633803
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-limit-step-msc-urban": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-scatter-msc-urban": 0.5,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-expanded+field+msc-orange-gpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-expanded.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "testem3-expanded+field+msc",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 1.4453529240159122,
+    "avg_time_per_primary": 0.0005322096468269231,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.224355076,
+    "total_time": 11.069960654
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-limit-step-msc-urban": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-scatter-msc-urban": 0.5,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+field+msc-geant4-g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat+field+msc",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.09585848650076291,
+    "avg_time_per_primary": 0.008024649640432693,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.043822287,
+    "total_time": 166.912712521
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+field+msc-orange-cpu": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "testem3-flat+field+msc",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-neutral": 6.239446682499995,
+     "along-step-uniform-msc": 81.9171224833749,
+     "annihil-2-gamma": 0.1779733626874993,
+     "brems-rel": 0.1424151385000002,
+     "brems-sb": 1.6887895544999967,
+     "conv-bethe-heitler": 0.32131903612499957,
+     "extend-from-primaries": 0.0032023030625010504,
+     "extend-from-secondaries": 1.6721305966249977,
+     "geo-boundary": 4.228398282374996,
+     "initialize-tracks": 1.3608445015625001,
+     "ioni-moller-bhabha": 0.20604543206249998,
+     "photoel-livermore": 1.4916938359374996,
+     "physics-discrete-select": 1.0462419919375017,
+     "pre-step": 16.864797433062552,
+     "scat-klein-nishina": 0.9238339224374992,
+     "tracking-cut": 0.1370808686874912
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.11284313038209776,
+    "avg_step_per_time": 10613611.887251787,
+    "avg_steps_per_primary": 72351.03110576923,
+    "avg_time_per_primary": 0.006816815225048077,
+    "avg_time_per_step": 9.421863269761346e-08,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     23079,
+     23089,
+     23074,
+     23075,
+     23095,
+     23073,
+     23075,
+     23104,
+     23106,
+     23076,
+     23096,
+     23079,
+     23097,
+     23074,
+     23097,
+     23103
+    ],
+    "num_steps": 1504901447,
+    "pre_emptying_time": null,
+    "queue_hwm": 128008.0625,
+    "setup_time": 0.087297435,
+    "slot_occupancy": null,
+    "total_time": 141.789756681,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+field+msc-orange-cpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat+field+msc",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.1125391558912933,
+    "avg_time_per_primary": 0.006835227820384615,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.078821566,
+    "total_time": 142.172738664
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+field+msc-orange-gpu": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem3-flat+field+msc",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 1382
+    },
+    "avg_event_per_time": 1.2795063528351287,
+    "avg_step_per_time": 120338228.7909337,
+    "avg_steps_per_primary": 72346.54841346154,
+    "avg_time_per_primary": 0.0006011933958173077,
+    "avg_time_per_step": 8.309911239738474e-09,
+    "emptying_step": 1383,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 1642,
+    "num_steps": 1504808207,
+    "pre_emptying_time": 0.010768162,
+    "queue_hwm": 11212226.0,
+    "setup_time": 0.281027377,
+    "slot_occupancy": 0.8739932631749329,
+    "total_time": 12.504822633,
+    "unconverged": 0,
+    "warmup_time": 0.062432998
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-limit-step-msc-urban": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-scatter-msc-urban": 0.5,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+field+msc-orange-gpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat+field+msc",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 1.7330303666254607,
+    "avg_time_per_primary": 0.00044386456466346153,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 3.23304365,
+    "total_time": 9.232382945
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-limit-step-msc-urban": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-scatter-msc-urban": 0.5,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+field+msc-orange-gpu+sync": {
+  "input": {
+   "enable_msc": true,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem3-flat+field+msc",
+   "orange",
+   "gpu+sync"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-neutral": 0.4443934704381949,
+     "along-step-uniform-msc": 7.446929408393785,
+     "annihil-2-gamma": 0.041176063708961326,
+     "brems-rel": 0.04395724793709837,
+     "brems-sb": 0.21001113581843664,
+     "conv-bethe-heitler": 0.08736256068479277,
+     "extend-from-primaries": 0.004974592161132128,
+     "extend-from-secondaries": 0.4277012499049302,
+     "geo-boundary": 0.6218670080499719,
+     "initialize-tracks": 1.761469441313298,
+     "ioni-moller-bhabha": 0.06064639856666294,
+     "photoel-livermore": 0.24342118276096728,
+     "physics-discrete-select": 0.4875499503463504,
+     "pre-step": 0.5584209935478923,
+     "scat-klein-nishina": 0.08878899360913756,
+     "tracking-cut": 0.017467391940765412
+    },
+    "active_hwm": {
+     "count": 1048576,
+     "index": 1382
+    },
+    "avg_event_per_time": 1.2648856647447302,
+    "avg_step_per_time": 118963145.57653254,
+    "avg_steps_per_primary": 72346.54841346154,
+    "avg_time_per_primary": 0.0006081425307211539,
+    "avg_time_per_step": 8.40596468052091e-09,
+    "emptying_step": 1383,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 1642,
+    "num_steps": 1504808207,
+    "pre_emptying_time": 0.010818565,
+    "queue_hwm": 11212226.0,
+    "setup_time": 0.28234691,
+    "slot_occupancy": 0.8739932631749329,
+    "total_time": 12.649364639,
+    "unconverged": 0,
+    "warmup_time": 0.06232497
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-limit-step-msc-urban": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-scatter-msc-urban": 0.5,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+field-geant4-g4": {
+  "input": {
+   "enable_msc": false,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat+field",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.1503132725100833,
+    "avg_time_per_primary": 0.005117517278317308,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.042111427,
+    "total_time": 106.444359389
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+field-orange-cpu": {
+  "input": {
+   "enable_msc": false,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "testem3-flat+field",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-neutral": 6.398143006937501,
+     "along-step-uniform-msc": 28.870111891499946,
+     "annihil-2-gamma": 0.1497189150624991,
+     "brems-rel": 0.11382345912499722,
+     "brems-sb": 1.618452045999999,
+     "conv-bethe-heitler": 0.29194650818749923,
+     "extend-from-primaries": 0.0021320523749998642,
+     "extend-from-secondaries": 1.5278558905625053,
+     "geo-boundary": 4.476991790312496,
+     "initialize-tracks": 1.2375473827500019,
+     "ioni-moller-bhabha": 0.18220576481250003,
+     "photoel-livermore": 1.4245617790624991,
+     "physics-discrete-select": 1.0055399725624994,
+     "pre-step": 12.951512121687482,
+     "scat-klein-nishina": 0.8824066905625016,
+     "tracking-cut": 0.10951136724999551
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.20919838521774756,
+    "avg_step_per_time": 16551041.899796477,
+    "avg_steps_per_primary": 60858.83826923077,
+    "avg_time_per_primary": 0.0036770397076923075,
+    "avg_time_per_step": 6.041915705695221e-08,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     19396,
+     19423,
+     19435,
+     19420,
+     19405,
+     19414,
+     19396,
+     19419,
+     19413,
+     19397,
+     19415,
+     19415,
+     19422,
+     19399,
+     19403,
+     19433
+    ],
+    "num_steps": 1265863836,
+    "pre_emptying_time": null,
+    "queue_hwm": 133458.9375,
+    "setup_time": 0.087328515,
+    "slot_occupancy": null,
+    "total_time": 76.48242592,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+field-orange-cpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat+field",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.2092402252382056,
+    "avg_time_per_primary": 0.0036763044407692306,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.078289578,
+    "total_time": 76.467132368
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+field-orange-gpu": {
+  "input": {
+   "enable_msc": false,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem3-flat+field",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 1159
+    },
+    "avg_event_per_time": 2.4965495566960194,
+    "avg_step_per_time": 197563550.0992304,
+    "avg_steps_per_primary": 60872.79990384616,
+    "avg_time_per_primary": 0.00030811756456730773,
+    "avg_time_per_step": 5.06166243468357e-09,
+    "emptying_step": 1160,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 1397,
+    "num_steps": 1266154238,
+    "pre_emptying_time": 0.004984762,
+    "queue_hwm": 11429696.0,
+    "setup_time": 0.281904669,
+    "slot_occupancy": 0.8643513080812644,
+    "total_time": 6.408845343,
+    "unconverged": 0,
+    "warmup_time": 0.063444381
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+field-orange-gpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat+field",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 2.2278176812049924,
+    "avg_time_per_primary": 0.00034528443495192307,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.199009565,
+    "total_time": 7.181916247
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-neutral": 0.25,
+    "along-step-uniform-msc-apply-eloss-fluct": 0.5,
+    "along-step-uniform-msc-propagate-uniform": 0.25,
+    "along-step-uniform-msc-update-time": 1.0,
+    "along-step-uniform-msc-update-track": 1.0,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+msc-geant4-g4": {
+  "input": {
+   "enable_msc": true,
+   "field": null,
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat+msc",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.11980161366665823,
+    "avg_time_per_primary": 0.006420871519903846,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.043886765,
+    "total_time": 133.554127614
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+msc-orange-cpu": {
+  "input": {
+   "enable_msc": true,
+   "field": null,
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "testem3-flat+msc",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-general-linear": 48.73692499681244,
+     "along-step-neutral": 6.015060571187496,
+     "annihil-2-gamma": 0.1672472508749988,
+     "brems-rel": 0.1333713225624976,
+     "brems-sb": 1.6561382304999999,
+     "conv-bethe-heitler": 0.3104596889375002,
+     "extend-from-primaries": 0.002630654687499862,
+     "extend-from-secondaries": 1.6238218354999974,
+     "geo-boundary": 4.011917906562507,
+     "initialize-tracks": 1.289625801750001,
+     "ioni-moller-bhabha": 0.1950649796249999,
+     "photoel-livermore": 1.4529598908125014,
+     "physics-discrete-select": 1.0125173633749984,
+     "pre-step": 16.23544789106249,
+     "scat-klein-nishina": 0.9049578934374995,
+     "tracking-cut": 0.12894451418749725
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.16039517283074914,
+    "avg_step_per_time": 15106454.584366994,
+    "avg_steps_per_primary": 72448.250625,
+    "avg_time_per_primary": 0.004795847379038461,
+    "avg_time_per_step": 6.619686931934751e-08,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     23145,
+     23127,
+     23137,
+     23100,
+     23113,
+     23102,
+     23104,
+     23091,
+     23094,
+     23125,
+     23112,
+     23140,
+     23137,
+     23179,
+     23098,
+     23137
+    ],
+    "num_steps": 1506923613,
+    "pre_emptying_time": null,
+    "queue_hwm": 128166.375,
+    "setup_time": 0.088969618,
+    "slot_occupancy": null,
+    "total_time": 99.753625484,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+msc-orange-cpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": null,
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat+msc",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.1548160726815221,
+    "avg_time_per_primary": 0.0049686751246634615,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.078834136,
+    "total_time": 103.348442593
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+msc-orange-gpu": {
+  "input": {
+   "enable_msc": true,
+   "field": null,
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem3-flat+msc",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 1387
+    },
+    "avg_event_per_time": 2.5719785216587767,
+    "avg_step_per_time": 242234968.13795954,
+    "avg_steps_per_primary": 72447.95759615385,
+    "avg_time_per_primary": 0.0002990813347596154,
+    "avg_time_per_step": 4.128223136762287e-09,
+    "emptying_step": 1388,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 1642,
+    "num_steps": 1506917518,
+    "pre_emptying_time": 0.00416693,
+    "queue_hwm": 11219737.0,
+    "setup_time": 0.290314293,
+    "slot_occupancy": 0.8752183519240274,
+    "total_time": 6.220891763,
+    "unconverged": 0,
+    "warmup_time": 0.063020731
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-limit-step-msc-urban": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-scatter-msc-urban": 0.5,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat+msc-orange-gpu+g4": {
+  "input": {
+   "enable_msc": true,
+   "field": null,
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat+msc",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 2.0386499941191447,
+    "avg_time_per_primary": 0.00037732360701923077,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.205662334,
+    "total_time": 7.848331026
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-limit-step-msc-urban": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-scatter-msc-urban": 0.5,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat-geant4-g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat",
+   "geant4",
+   "g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.19372405584173588,
+    "avg_time_per_primary": 0.003970755030336538,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.042708731,
+    "total_time": 82.591704631
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": null,
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat-orange-cpu": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": false,
+   "num_track_slots": 65536,
+   "use_device": false
+  },
+  "name": [
+   "testem3-flat",
+   "orange",
+   "cpu"
+  ],
+  "result": [
+   {
+    "action_times": {
+     "along-step-general-linear": 9.631367797749997,
+     "along-step-neutral": 6.8954977348125075,
+     "annihil-2-gamma": 0.1597281644374996,
+     "brems-rel": 0.12412808406250056,
+     "brems-sb": 1.6705186224374993,
+     "conv-bethe-heitler": 0.30415487906249966,
+     "extend-from-primaries": 0.0023893168125000428,
+     "extend-from-secondaries": 1.6028324701250036,
+     "geo-boundary": 4.903484762312496,
+     "initialize-tracks": 1.3377851033125003,
+     "ioni-moller-bhabha": 0.19131671575000014,
+     "photoel-livermore": 1.4752329596250007,
+     "physics-discrete-select": 1.050862362437499,
+     "pre-step": 13.659524401937485,
+     "scat-klein-nishina": 0.9054368826875006,
+     "tracking-cut": 0.11847124562499543
+    },
+    "active_hwm": null,
+    "avg_event_per_time": 0.3049841215257136,
+    "avg_step_per_time": 24456995.585107535,
+    "avg_steps_per_primary": 61685.41966346154,
+    "avg_time_per_primary": 0.002522199402980769,
+    "avg_time_per_step": 4.088809668056384e-08,
+    "emptying_step": null,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": [
+     19668,
+     19676,
+     19676,
+     19706,
+     19680,
+     19664,
+     19663,
+     19691,
+     19679,
+     19707,
+     19681,
+     19678,
+     19678,
+     19699,
+     19673,
+     19671
+    ],
+    "num_steps": 1283056729,
+    "pre_emptying_time": null,
+    "queue_hwm": 133647.1875,
+    "setup_time": 0.086953492,
+    "slot_occupancy": null,
+    "total_time": 52.461747582,
+    "unconverged": 0,
+    "warmup_time": 0.0
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat-orange-cpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 4096,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat",
+   "orange",
+   "cpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 0.29807114588740985,
+    "avg_time_per_primary": 0.002580695179134615,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.078338903,
+    "total_time": 53.678459726
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {},
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 16777216,
+    "primaries": 65536,
+    "processes": 1,
+    "secondaries": 131072,
+    "streams": 16,
+    "tracks": 65536
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat-orange-gpu": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": true,
+   "num_track_slots": 1048576,
+   "use_device": true
+  },
+  "name": [
+   "testem3-flat",
+   "orange",
+   "gpu"
+  ],
+  "result": [
+   {
+    "action_times": {},
+    "active_hwm": {
+     "count": 1048576,
+     "index": 1174
+    },
+    "avg_event_per_time": 3.241580155800926,
+    "avg_step_per_time": 259970411.11566424,
+    "avg_steps_per_primary": 61691.283173076925,
+    "avg_time_per_primary": 0.00023730117173076924,
+    "avg_time_per_step": 3.84659160136146e-09,
+    "emptying_step": 1175,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "num_step_iters": 1378,
+    "num_steps": 1283178690,
+    "pre_emptying_time": 0.003905293,
+    "queue_hwm": 11363175.0,
+    "setup_time": 0.278424132,
+    "slot_occupancy": 0.8880512046537137,
+    "total_time": 4.935864372,
+    "unconverged": 0,
+    "warmup_time": 0.061604839
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 16,
+    "initializers": 67108864,
+    "primaries": 1048576,
+    "processes": 1,
+    "secondaries": 2097152,
+    "streams": 1,
+    "tracks": 1048576
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ },
+ "testem3-flat-orange-gpu+g4": {
+  "input": {
+   "enable_msc": false,
+   "field": null,
+   "geometry_name": "testem3-flat.gdml",
+   "merge_events": null,
+   "num_track_slots": 262144,
+   "use_device": null
+  },
+  "name": [
+   "testem3-flat",
+   "orange",
+   "gpu+g4"
+  ],
+  "result": [
+   {
+    "avg_event_per_time": 2.5749335437936383,
+    "avg_time_per_primary": 0.00029873810572115383,
+    "gpu_energy_wh": 0.0,
+    "num_events": 16,
+    "num_primaries": 20800,
+    "setup_time": 0.193965443,
+    "total_time": 6.213752599
+   }
+  ],
+  "system": {
+   "build_type": "release,shared",
+   "debug": null,
+   "geant4": "11.3.2",
+   "occupancy": {
+    "add-primary": 1.0,
+    "along-step-general-linear-apply-eloss-fluct": 0.5,
+    "along-step-general-linear-propagate-linear": 0.25,
+    "along-step-general-linear-update-time": 1.0,
+    "along-step-general-linear-update-track": 1.0,
+    "along-step-neutral": 0.25,
+    "annihil-2-gamma": 0.5,
+    "brems-rel": 0.375,
+    "brems-sb": 0.375,
+    "conv-bethe-heitler": 0.5,
+    "extend-from-primaries": 1.0,
+    "extend-from-secondaries-locate-alive": 1.0,
+    "extend-from-secondaries-process-secondaries": 0.375,
+    "geo-boundary": 0.375,
+    "initialize-tracks": 0.5,
+    "ioni-moller-bhabha": 0.5,
+    "photoel-livermore": 0.5,
+    "physics-discrete-select": 0.5,
+    "pre-step": 0.375,
+    "reset-counters": 1.0,
+    "rng-reseed": 1.0,
+    "scat-klein-nishina": 0.5,
+    "tracking-cut": 1.0,
+    "update-active": 1.0,
+    "update-secondaries": 1.0
+   },
+   "openmp": "event",
+   "sizes": {
+    "events": 1,
+    "initializers": 134217728,
+    "primaries": 4194304,
+    "processes": 1,
+    "secondaries": 8388608,
+    "streams": 16,
+    "tracks": 4194304
+   },
+   "vecgeom": null,
+   "version": "0.7.1"
+  }
+ }
+}

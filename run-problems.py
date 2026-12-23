@@ -153,7 +153,7 @@ class Wildstyle(System):
 class Local(System):
     """CPU-only test run in a GPU-less container (no srun)."""
     _INSTALL = Path(environ.get(
-        "CELER_INSTALL", "/work/install/celeritas-release-orange-cuda-v0.7.1"))
+        "CELER_INSTALL", "/work/install/celeritas-release-orange-cuda-v0.7.1-celer-event"))
     build_dirs = {"orange": _INSTALL}
     name = "local"
     num_jobs = 1
@@ -168,7 +168,7 @@ class Milan0(System):
     """One A100 of ExCL milan0 inside a Slurm job (see run-milan0.sbatch)."""
     _INSTALL = Path(environ.get(
         "CELER_INSTALL",
-        Path.home() / "claude" / "install" / "celeritas-release-orange-cuda-v0.7.1"))
+        Path.home() / "claude" / "install" / "celeritas-release-orange-cuda-v0.7.1-celer-event"))
     build_dirs = {"orange": _INSTALL}
     name = "milan0"
     num_jobs = 1  # one GPU per job (the other A100 may be in use)
@@ -749,6 +749,22 @@ async def main():
         name = inp['_outdir']
         print(f"Running problem {i} of {_num_inputs}: {name}...")
         start = time.monotonic()
+        # Skip problems that already finished (e.g. job was requeued/preempted):
+        # reuse their saved results unless CELER_FORCE_RERUN is set
+        outdir = results_dir / name
+        saved = [outdir / f"{j:d}.json" for j in range(system.num_jobs)]
+        if (not environ.get("CELER_FORCE_RERUN")
+                and all(f.exists() for f in saved)
+                and not any(outdir.glob("*.inp.json"))):
+            print(f"Skipping {name}: results already exist in {outdir}")
+            result = [json.loads(f.read_text()) for f in saved]
+            try:
+                summaries[name] = summary = summarize_all(result)
+            except Exception as e:
+                print(f"Saved results unusable ({e!r}): rerunning")
+            else:
+                summary['name'] = inp['_name']
+                continue
         tasks = [run_celeritas(system, results_dir, build_instance(inp, i))
                  for i in range(system.num_jobs)]
         if not summaries:
