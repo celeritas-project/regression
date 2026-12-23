@@ -12,7 +12,10 @@ set -e
 ME=$(id -un)
 INSTALL_ROOT=${INSTALL_ROOT:-/home/$ME/claude/install}
 RUN_ROOT=${RUN_ROOT:-/home/$ME/claude/run}
-export CELER_INSTALL=${INSTALL:-$INSTALL_ROOT/celeritas-release-orange-cuda-v0.7.1-celer-event}
+# TAG selects the version: install celeritas-release-orange-cuda-$TAG-celer-event, results in results/milan0-$TAG
+TAG=${TAG:-v0.7.1}
+[ "$TAG" = v0.7.1 ] || export RESULTS_TAG=$TAG
+export CELER_INSTALL=${INSTALL:-$INSTALL_ROOT/celeritas-release-orange-cuda-$TAG-celer-event}
 . "$RUN_ROOT/regression/celer-cuda-env.sh"   # celer-cuda view (Geant4 11.3), not dunesw
 
 echo "Running on $(hostname) at $(date -Is), job $SLURM_JOB_ID, $SLURM_CPUS_ON_NODE CPUs"

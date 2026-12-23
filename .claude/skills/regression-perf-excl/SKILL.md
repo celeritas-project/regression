@@ -51,3 +51,6 @@ After installing, copy the cache next to the install so the regression records i
 `cp /work/build/<name>/CMakeCache.txt /work/install/<name>/`.
 
 Requeue-safe: `submit-excl.sh` passes `--requeue`; `run-problems.py` skips problems whose `<n>.json` already exist (no `*.inp.json` failure marker) and re-summarizes them from disk. Set `CELER_FORCE_RERUN=1` (or delete `results/<system>`) to redo everything.
+
+## Several versions in parallel
+`TAG=<label> ./submit-excl.sh` runs install `celeritas-release-orange-cuda-<label>-celer-event` and writes `results/milan0-<label>` and `build-files/milan0-<label>` (via `RESULTS_TAG`), so jobs don't clobber each other. Build each version in its own worktree (`/work/build/celeritas-wt-<label>`), build dir and install. Without `TAG` it is v0.7.1 -> `results/milan0`. milan0 has two A100s: a third job queues until one is free.

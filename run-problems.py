@@ -690,6 +690,9 @@ async def main():
         Sys = _systems[sysname]
 
     system = Sys()
+    # Separate results/build-files per version when running several in parallel
+    if environ.get("RESULTS_TAG"):
+        system.name = f"{system.name}-{environ['RESULTS_TAG']}"
     system.build_dirs['geant4'] = system.build_dirs['orange']
 
     # Copy build files
