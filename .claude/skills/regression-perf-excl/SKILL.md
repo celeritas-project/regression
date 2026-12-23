@@ -1,0 +1,41 @@
+---
+name: regression-perf-excl
+description: Run the Celeritas regression suite (run-problems.py, CPU + GPU problems) for a release/commit locally in the GPU-less container or on an ExCL GPU node (milan0 A100) via Slurm; use when producing results/<system> for a new tag.
+---
+
+# Celeritas regression performance on ExCL
+
+Companion to the dune-perf `celer-optical-perf` skill (build pipeline, node map, container/node path mapping); this repo is
+`/work/run/regression` (node: `/home/$USER/claude/run/regression`; `$USER` is empty in the container, use `id -un`).
+
+## 1. Build + install the tag (container, once per tag)
+Never build old tags in `/work/src`. Worktree per tag, then dune-perf's build script (builds all apps incl. celer-sim/celer-g4):
+```
+SHA=$(git -C /work/src rev-parse vX.Y.Z^{commit})
+git -C /work/src worktree add --detach /work/build/celeritas-wt-vX.Y.Z $SHA
+/work/run/dune-perf/celer-optical/build.sh cuda $SHA /work/build/celeritas-wt-vX.Y.Z --preset-source /work/src \
+  --build /work/build/celeritas-release-orange-cuda-vX.Y.Z --install /work/install/celeritas-release-orange-cuda-vX.Y.Z \
+  -j "$SLURM_CPUS_ON_NODE"          # else: squeue --me -h -w $(hostname -s) -o %C ; never nproc
+```
+ORANGE only (no VecGeom build): `run-problems.py` drops the VecGeom problems for `local` and `milan0`. Keep build/install trees; report them.
+Confirm the version with `<install>/bin/celer-sim --version`.
+
+## 2. Local CPU test (container, no GPU)
+`CELER_INSTALL=/work/install/celeritas-release-orange-cuda-vX.Y.Z LOCAL_CPUS=16 python3 -I run-problems.py local testem15`
+- Extra args after the system name are substring filters on problem name / geometry file. `local` = `Local` class: CPU only
+  (celer-sim, celer-g4 with Celeritas, pure Geant4), 1 job of `LOCAL_CPUS` threads, results in `results/local/`.
+- Run under the session's CPU binding (see dune-perf skill: `taskset`), source `dunesw-cuda-env.sh` first. `CELER_DISABLE_DEVICE=1`
+  is set by the script for non-device problems (the CUDA install runs in a GPU-less container).
+
+## 3. GPU+CPU run on milan0 (A100)
+`./submit-excl.sh [filter ...]` (env: `NODE`, `PARTITION` default `milan-long` since `milan` is capped at 4 h, `TIME`, `INSTALL` as seen on the
+node, `AFTER=<jobid>`). It requests one GPU and 32 logical CPUs (16 physical cores; override with `CPUS=`), logs to
+`/home/$USER/claude/install/perf-logs/a100-regression-celer-<jobid>.log` (absolute path required).
+- `run-milan0.sbatch` sources `dunesw-cuda-env.sh`, prints `nvidia-smi pmon` and `ps auvww` of any other GPU process (occupancy check: if
+  another process shares the GPU, say so in the results), then runs `run-problems.py milan0`.
+- `Milan0` class: 1 job, 1 GPU, `cpu_per_job` = 16 threads (`CELER_THREADS`), events = 16, as on Perlmutter. This differs from
+  Perlmutter (4 jobs x 16 cores) so numbers are not directly comparable; say so.
+- Results `results/milan0/` (index.json, summaries.json, per-problem dirs) are written on the node into the shared repo; one job at a
+  time. `summaries.json` is written only at the end, so a timeout loses the summary (per-problem JSON stay).
+- Check: `sacct -X -S today -o JobID,JobName%30,State,ExitCode,Elapsed`. Then `summarize.py`/`analyze.py`/`update-plots.py` as for other systems.
+- After submit, report job id, node, log path and the core command (`python3 run-problems.py milan0 ...` + `CELER_INSTALL`).

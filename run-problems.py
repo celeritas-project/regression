@@ -151,14 +151,35 @@ class Wildstyle(System):
 
 
 class Local(System):
-    build_dirs = {
-        "orange": Path("/Users/seth/Code/celeritas/build-reldeb"),
-        "vecgeom": Path("/Users/seth/Code/celeritas/build-vecgeom-reldeb"),
-    }
-    name = "testing"
+    """CPU-only test run in a GPU-less container (no srun)."""
+    _INSTALL = Path(environ.get(
+        "CELER_INSTALL", "/work/install/celeritas-release-orange-cuda-v0.7.1"))
+    build_dirs = {"orange": _INSTALL}
+    name = "local"
     num_jobs = 1
     gpu_per_job = 0
-    cpu_per_job = 1
+    cpu_per_job = int(environ.get("LOCAL_CPUS", 16))
+
+    def filter_problems(self, inputs):
+        return [i for i in inputs if i['_geometry'] != "vecgeom"]
+
+
+class Milan0(System):
+    """One A100 of ExCL milan0 inside a Slurm job (see run-milan0.sbatch)."""
+    _INSTALL = Path(environ.get(
+        "CELER_INSTALL",
+        Path.home() / "claude" / "install" / "celeritas-release-orange-cuda-v0.7.1"))
+    build_dirs = {"orange": _INSTALL}
+    name = "milan0"
+    num_jobs = 1  # one GPU per job (the other A100 may be in use)
+    gpu_per_job = 1
+    # Threads (and events) per job, as on Perlmutter. The job allocates 2x this many
+    # logical CPUs (= this many physical cores with SMT); see submit-excl.sh
+    cpu_per_job = int(environ.get("CELER_THREADS", 16))
+
+    def filter_problems(self, inputs):
+        # No VecGeom build
+        return [i for i in inputs if i['_geometry'] != "vecgeom"]
 
 
 class Frontier(System):
@@ -665,7 +686,7 @@ async def main():
         Sys = Local
     else:
         # TODO: use metaclass to build this list automatically
-        _systems = {S.name: S for S in [Frontier, Perlmutter, Wildstyle]}
+        _systems = {S.name: S for S in [Frontier, Perlmutter, Wildstyle, Local, Milan0]}
         Sys = _systems[sysname]
 
     system = Sys()
@@ -705,6 +726,17 @@ async def main():
                    for p in sync_problems]
 
     inputs = system.filter_problems(inputs)
+    # Pure-Geant4 problems ignore the geometry choice: drop duplicate names
+    inputs = list({i['_outdir']: i for i in inputs}.values())
+    # Optional extra arguments: only run problems whose name or geometry
+    # contains one of these substrings (e.g. "testem15")
+    only = sys.argv[2:]
+    if only:
+        inputs = [i for i in inputs
+                  if any(o in i['_outdir'] or o in i['geometry_file']
+                         for o in only)]
+        if not inputs:
+            raise SystemExit(f"No problems match {only}")
     with open(results_dir / "index.json", "w") as f:
         json.dump([(inp['_outdir'], inp['_name'])
                    for inp in inputs], f, indent=0)
